@@ -22,7 +22,7 @@ After the campaign, an insight report summarises cost efficiency, strategy phase
 
 ## Quickstart
 ```bash
-git clone https://github.com/YOUR_USERNAME/aede.git
+git clone https://github.com/nehamungale/aede.git
 cd aede
 pip install -r requirements.txt
 streamlit run app.py
